@@ -1,129 +1,149 @@
 
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f2f5fa;
-    margin: 0;
-    padding: 30px;
-    color: #26334a;
+
+    background: linear-gradient(
+        135deg,
+        #667eea,
+        #764ba2
+    );
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
 }
 
 .container {
-    max-width: 650px;
-    margin: 30px auto;
-    background-color: white;
-    padding: 35px;
-    border-radius: 18px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
-}
+    background: #ffffff;
 
-.subtitle {
-    color: #718096;
-    font-size: 14px;
+    width: 100%;
+    max-width: 500px;
+
+    padding: 40px 25px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
 }
 
 h1 {
-    color: #344e7a;
-    font-size: 32px;
+    color: #333333;
+    font-size: 28px;
+    margin-bottom: 12px;
 }
 
-.progress {
-    background-color: #eef3fb;
-    padding: 15px;
-    border-radius: 12px;
-    margin: 25px 0;
-}
-
-.progress-bar {
-    height: 10px;
-    background-color: #d5deeb;
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-#progressFill {
-    height: 100%;
-    width: 0%;
-    background-color: #5686c5;
-    transition: width 0.3s;
+.subtitle {
+    color: #888888;
+    font-size: 16px;
+    margin-bottom: 30px;
 }
 
 .card {
-    text-align: center;
-    padding: 30px 15px;
-    border: 1px solid #dce4f0;
-    border-radius: 15px;
-    margin-bottom: 20px;
-}
+    background: #f3f0ff;
 
-.label {
-    color: #718096;
-    font-size: 12px;
-    letter-spacing: 2px;
+    min-height: 220px;
+
+    border-radius: 18px;
+
+    padding: 35px 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 18px;
+
+    margin-bottom: 25px;
 }
 
 .card h2 {
-    font-size: 38px;
-    color: #344e7a;
+    font-size: 34px;
+    color: #6546b5;
 }
 
-.translation {
-    font-size: 23px;
-    color: #52845c;
-}
-
-.hidden {
-    display: none;
+.card p {
+    font-size: 22px;
+    color: #555555;
 }
 
 button {
-    padding: 11px 16px;
-    border: none;
-    border-radius: 8px;
-    background-color: #527db5;
+    background: #6546b5;
     color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 13px 18px;
+
+    font-size: 15px;
+
     cursor: pointer;
-    font-size: 14px;
-    margin: 4px;
+
+    transition: 0.3s;
 }
 
 button:hover {
-    background-color: #365e91;
+    background: #49318c;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+.flip-button {
+    background: #8b72ce;
+    font-size: 13px;
+    padding: 9px 16px;
 }
 
 .buttons {
     display: flex;
     justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
-    gap: 5px;
+    gap: 10px;
 }
 
-#knownButton {
-    background-color: #39865d;
+#counter {
+    margin-top: 23px;
+    color: #777777;
+    font-size: 15px;
 }
 
-#knownButton:hover {
-    background-color: #286b47;
-}
-
-.reset {
-    background-color: #8993a3;
-    margin-top: 15px;
-}
-
-@media (max-width: 500px) {
-    body {
-        padding: 10px;
-    }
+@media (max-width: 450px) {
 
     .container {
-        padding: 20px;
+        padding: 30px 18px;
     }
 
     h1 {
-        font-size: 26px;
+        font-size: 23px;
+    }
+
+    .card h2 {
+        font-size: 29px;
+    }
+
+    .buttons {
+        gap: 8px;
+    }
+
+    .buttons button {
+        padding: 12px 13px;
+        font-size: 13px;
     }
 }
